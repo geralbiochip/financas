@@ -1,0 +1,2 @@
+Em src/lib/format.js, na linha CATEGORIAS_BASE, acrescenta 'Subsídio de alimentação' antes de 'Outros'.
+Exemplo: [..., 'Cartão de crédito','Salário','Subsídio de alimentação','Outros']
