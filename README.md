@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finanças Pessoais v2
 
 React + Vite + Tailwind + Supabase + Recharts.
@@ -25,3 +26,6 @@ VITE_SUPABASE_URL=...
 VITE_SUPABASE_ANON_KEY=sb_publishable_...
 ```
 Nunca uses a chave `sb_secret_...` no frontend.
+=======
+# financas
+>>>>>>> d7bb6cd03f746783f4b664f2c694afd193138a11
